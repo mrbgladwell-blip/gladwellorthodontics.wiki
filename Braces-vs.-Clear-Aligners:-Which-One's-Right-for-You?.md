@@ -47,6 +47,8 @@ Traditional braces may occasionally irritate the lips or cheeks because of brack
 Clear aligners feature smooth plastic surfaces that generally reduce irritation while providing a comfortable fit.
 Your Orthodontist Wake Forest NC can help you understand which option is likely to feel more comfortable based on your treatment plan.
 
+![Orthodontist Wake Forest NC](https://whimuc.com/SQ8uVx5x8XjgszAwqj4fa1/9phueVsj54Uygk.jpeg)
+
 ## Comparing Oral Hygiene
 Maintaining good oral hygiene is essential throughout orthodontic treatment.
 
